@@ -1,0 +1,52 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "50dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "34dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "sc44bc7c274a4c1e8eb50d513e13eec8",
+    "_text_": "Lets Go !!!",
+    "_top_": {
+        "type": "string",
+        "value": "261dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "300dp"
+    },
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "displaytext": true,
+    "focusskin": "s6d70baec3944484ada65d2634bee165",
+    "id": "btnGo",
+    "ide_onClick": "AS_Button_c15eca8d72504612959c0cbb4ff40804",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "b65e2b7aedb14a36a3f145d174f1e80b",
+    "name": "kony.ui.Button",
+    "parent": "FlexContainer0a3143893678043",
+    "pf": "frmLoginWeb",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "wType": "Button",
+    "zindex": 1
+}

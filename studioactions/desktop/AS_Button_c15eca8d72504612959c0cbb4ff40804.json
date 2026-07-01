@@ -1,0 +1,121 @@
+{
+    "AS_Button_c15eca8d72504612959c0cbb4ff40804": {
+        "id": "AS_Button_c15eca8d72504612959c0cbb4ff40804",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "SHOW_ALERT_f46aabc01df84dfaaa34b0e949a513b3",
+            "type": "SHOW_ALERT",
+            "alertType": "constants.ALERT_TYPE_INFO",
+            "alertTitle": "Login Failed",
+            "yesLabel": "OK",
+            "alertMessage": "Login Failed..Login Failed..Login Failed.. ",
+            "messageType": "constant",
+            "parentId": "INVOKE_IDENTITY_SERVICE_ide_onClick_fb0d5b39e6894afb85634679a9e6c91a",
+            "callbackType": "Failure",
+            "alertTitlei18n": null,
+            "yesLabeli18n": null,
+            "noLabeli18n": null,
+            "alertMessagei18n": null,
+            "iconPosition": "constants.ALERT_ICON_POSITION_LEFT",
+            "disabled": null
+        }, {
+            "id": "NAVIGATE_TO_FORM__a33359b257a7479cbb8416371adb6d5d",
+            "type": "NAVIGATE_TO_FORM",
+            "formId": "frmDashboardWeb",
+            "formKUID": "f1148baafc3c424d9e10c87daf19208a",
+            "projectName": "SampleAppFactory",
+            "mappings": {},
+            "mappingsOrder": [],
+            "parentId": "INVOKE_IDENTITY_SERVICE_ide_onClick_fb0d5b39e6894afb85634679a9e6c91a",
+            "callbackType": "Success",
+            "enableMappingEditor": true,
+            "package": "",
+            "isCustomInput": false
+        }, {
+            "id": "INVOKE_IDENTITY_SERVICE_ide_onClick_fb0d5b39e6894afb85634679a9e6c91a",
+            "type": "INVOKE_IDENTITY_SERVICE",
+            "mappings": {
+                "ME_Mapping_a3d96d6f78134bb2a3ecbdbd4ff181dd": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_a3d96d6f78134bb2a3ecbdbd4ff181dd",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "txtUsr",
+                        "widgetPath": "this.view.txtUsr",
+                        "widgetType": "TextField",
+                        "dataType": "string",
+                        "itemId": "frmLoginWeb",
+                        "widgetKUID": "eebd40eadfe84beeb4afe70562281de7",
+                        "itemKUID": "g8ce2b5a43cb4f77956a78eb339848a6",
+                        "forkedPlatform": "all"
+                    },
+                    "target": {
+                        "type": "Services",
+                        "propertyName": "userid",
+                        "dataType": "string",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "operationname": "login",
+                            "servicename": "MEAAppUserRepository",
+                            "type": "identity",
+                            "isDeepLinkRequired": false,
+                            "login_type": "basic"
+                        }
+                    }
+                },
+                "ME_Mapping_dbb7fd7e641b4eecb7b8fdfe673a9126": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_dbb7fd7e641b4eecb7b8fdfe673a9126",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "txtPwd",
+                        "widgetPath": "this.view.txtPwd",
+                        "widgetType": "TextField",
+                        "dataType": "string",
+                        "itemId": "frmLoginWeb",
+                        "widgetKUID": "hceb467089af4880833ce5ae23980750",
+                        "itemKUID": "g8ce2b5a43cb4f77956a78eb339848a6",
+                        "forkedPlatform": "all"
+                    },
+                    "target": {
+                        "type": "Services",
+                        "propertyName": "password",
+                        "dataType": "string",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "operationname": "login",
+                            "servicename": "MEAAppUserRepository",
+                            "type": "identity",
+                            "isDeepLinkRequired": false,
+                            "login_type": "basic"
+                        }
+                    }
+                }
+            },
+            "mappingsOrder": ["ME_Mapping_a3d96d6f78134bb2a3ecbdbd4ff181dd", "ME_Mapping_dbb7fd7e641b4eecb7b8fdfe673a9126"],
+            "serviceconfig": {
+                "operationname": "login",
+                "servicename": "MEAAppUserRepository",
+                "type": "identity",
+                "isDeepLinkRequired": false,
+                "login_type": "basic"
+            },
+            "enableMappingEditor": true,
+            "useDeviceBrowser": false,
+            "isDeepLinkRequired": false
+        }]
+    }
+}

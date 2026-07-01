@@ -1,0 +1,1231 @@
+{
+    "@class": "com.kony.gen.viz.model.container.KVizSegment2",
+    "DNDConfig": null,
+    "_data_": [
+        {
+            "lblIBAN": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "IBAN"
+            },
+            "lblaccountId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountId"
+            },
+            "lblaccountStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountStatus"
+            },
+            "lblarrangementId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ArrangementId"
+            },
+            "lblavailableBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableBalance"
+            },
+            "lblavailableFunds": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableFunds"
+            },
+            "lblavailableLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableLimit"
+            },
+            "lblcategoryId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryId"
+            },
+            "lblcategoryName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryName"
+            },
+            "lblclearedBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ClearedBalance"
+            },
+            "lblcurrencyId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CurrencyId"
+            },
+            "lblcustomerId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerId"
+            },
+            "lblcustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerName"
+            },
+            "lbldisplayName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "DisplayName"
+            },
+            "lbllimitReference": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LimitReference"
+            },
+            "lbllockedAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LockedAmount"
+            },
+            "lblonlineActualBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineActualBalance"
+            },
+            "lblonlineLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineLimit"
+            },
+            "lblopeningDate": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OpeningDate"
+            },
+            "lblproductGroupId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductGroupId"
+            },
+            "lblproductId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductId"
+            },
+            "lblproductName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductName"
+            },
+            "lblsortCode": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "SortCode"
+            },
+            "lblworkingBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "WorkingBalance"
+            }
+        },
+        {
+            "lblIBAN": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "IBAN"
+            },
+            "lblaccountId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountId"
+            },
+            "lblaccountStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountStatus"
+            },
+            "lblarrangementId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ArrangementId"
+            },
+            "lblavailableBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableBalance"
+            },
+            "lblavailableFunds": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableFunds"
+            },
+            "lblavailableLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableLimit"
+            },
+            "lblcategoryId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryId"
+            },
+            "lblcategoryName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryName"
+            },
+            "lblclearedBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ClearedBalance"
+            },
+            "lblcurrencyId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CurrencyId"
+            },
+            "lblcustomerId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerId"
+            },
+            "lblcustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerName"
+            },
+            "lbldisplayName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "DisplayName"
+            },
+            "lbllimitReference": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LimitReference"
+            },
+            "lbllockedAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LockedAmount"
+            },
+            "lblonlineActualBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineActualBalance"
+            },
+            "lblonlineLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineLimit"
+            },
+            "lblopeningDate": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OpeningDate"
+            },
+            "lblproductGroupId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductGroupId"
+            },
+            "lblproductId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductId"
+            },
+            "lblproductName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductName"
+            },
+            "lblsortCode": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "SortCode"
+            },
+            "lblworkingBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "WorkingBalance"
+            }
+        },
+        {
+            "lblIBAN": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "IBAN"
+            },
+            "lblaccountId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountId"
+            },
+            "lblaccountStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountStatus"
+            },
+            "lblarrangementId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ArrangementId"
+            },
+            "lblavailableBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableBalance"
+            },
+            "lblavailableFunds": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableFunds"
+            },
+            "lblavailableLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableLimit"
+            },
+            "lblcategoryId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryId"
+            },
+            "lblcategoryName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryName"
+            },
+            "lblclearedBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ClearedBalance"
+            },
+            "lblcurrencyId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CurrencyId"
+            },
+            "lblcustomerId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerId"
+            },
+            "lblcustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerName"
+            },
+            "lbldisplayName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "DisplayName"
+            },
+            "lbllimitReference": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LimitReference"
+            },
+            "lbllockedAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LockedAmount"
+            },
+            "lblonlineActualBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineActualBalance"
+            },
+            "lblonlineLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineLimit"
+            },
+            "lblopeningDate": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OpeningDate"
+            },
+            "lblproductGroupId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductGroupId"
+            },
+            "lblproductId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductId"
+            },
+            "lblproductName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductName"
+            },
+            "lblsortCode": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "SortCode"
+            },
+            "lblworkingBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "WorkingBalance"
+            }
+        },
+        {
+            "lblIBAN": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "IBAN"
+            },
+            "lblaccountId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountId"
+            },
+            "lblaccountStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountStatus"
+            },
+            "lblarrangementId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ArrangementId"
+            },
+            "lblavailableBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableBalance"
+            },
+            "lblavailableFunds": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableFunds"
+            },
+            "lblavailableLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableLimit"
+            },
+            "lblcategoryId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryId"
+            },
+            "lblcategoryName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryName"
+            },
+            "lblclearedBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ClearedBalance"
+            },
+            "lblcurrencyId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CurrencyId"
+            },
+            "lblcustomerId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerId"
+            },
+            "lblcustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerName"
+            },
+            "lbldisplayName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "DisplayName"
+            },
+            "lbllimitReference": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LimitReference"
+            },
+            "lbllockedAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LockedAmount"
+            },
+            "lblonlineActualBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineActualBalance"
+            },
+            "lblonlineLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineLimit"
+            },
+            "lblopeningDate": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OpeningDate"
+            },
+            "lblproductGroupId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductGroupId"
+            },
+            "lblproductId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductId"
+            },
+            "lblproductName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductName"
+            },
+            "lblsortCode": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "SortCode"
+            },
+            "lblworkingBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "WorkingBalance"
+            }
+        },
+        {
+            "lblIBAN": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "IBAN"
+            },
+            "lblaccountId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountId"
+            },
+            "lblaccountStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountStatus"
+            },
+            "lblarrangementId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ArrangementId"
+            },
+            "lblavailableBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableBalance"
+            },
+            "lblavailableFunds": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableFunds"
+            },
+            "lblavailableLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableLimit"
+            },
+            "lblcategoryId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryId"
+            },
+            "lblcategoryName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryName"
+            },
+            "lblclearedBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ClearedBalance"
+            },
+            "lblcurrencyId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CurrencyId"
+            },
+            "lblcustomerId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerId"
+            },
+            "lblcustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerName"
+            },
+            "lbldisplayName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "DisplayName"
+            },
+            "lbllimitReference": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LimitReference"
+            },
+            "lbllockedAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LockedAmount"
+            },
+            "lblonlineActualBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineActualBalance"
+            },
+            "lblonlineLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineLimit"
+            },
+            "lblopeningDate": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OpeningDate"
+            },
+            "lblproductGroupId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductGroupId"
+            },
+            "lblproductId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductId"
+            },
+            "lblproductName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductName"
+            },
+            "lblsortCode": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "SortCode"
+            },
+            "lblworkingBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "WorkingBalance"
+            }
+        },
+        {
+            "lblIBAN": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "IBAN"
+            },
+            "lblaccountId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountId"
+            },
+            "lblaccountStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountStatus"
+            },
+            "lblarrangementId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ArrangementId"
+            },
+            "lblavailableBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableBalance"
+            },
+            "lblavailableFunds": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableFunds"
+            },
+            "lblavailableLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableLimit"
+            },
+            "lblcategoryId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryId"
+            },
+            "lblcategoryName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryName"
+            },
+            "lblclearedBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ClearedBalance"
+            },
+            "lblcurrencyId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CurrencyId"
+            },
+            "lblcustomerId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerId"
+            },
+            "lblcustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerName"
+            },
+            "lbldisplayName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "DisplayName"
+            },
+            "lbllimitReference": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LimitReference"
+            },
+            "lbllockedAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LockedAmount"
+            },
+            "lblonlineActualBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineActualBalance"
+            },
+            "lblonlineLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineLimit"
+            },
+            "lblopeningDate": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OpeningDate"
+            },
+            "lblproductGroupId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductGroupId"
+            },
+            "lblproductId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductId"
+            },
+            "lblproductName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductName"
+            },
+            "lblsortCode": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "SortCode"
+            },
+            "lblworkingBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "WorkingBalance"
+            }
+        },
+        {
+            "lblIBAN": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "IBAN"
+            },
+            "lblaccountId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountId"
+            },
+            "lblaccountStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountStatus"
+            },
+            "lblarrangementId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ArrangementId"
+            },
+            "lblavailableBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableBalance"
+            },
+            "lblavailableFunds": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableFunds"
+            },
+            "lblavailableLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableLimit"
+            },
+            "lblcategoryId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryId"
+            },
+            "lblcategoryName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryName"
+            },
+            "lblclearedBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ClearedBalance"
+            },
+            "lblcurrencyId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CurrencyId"
+            },
+            "lblcustomerId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerId"
+            },
+            "lblcustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerName"
+            },
+            "lbldisplayName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "DisplayName"
+            },
+            "lbllimitReference": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LimitReference"
+            },
+            "lbllockedAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LockedAmount"
+            },
+            "lblonlineActualBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineActualBalance"
+            },
+            "lblonlineLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineLimit"
+            },
+            "lblopeningDate": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OpeningDate"
+            },
+            "lblproductGroupId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductGroupId"
+            },
+            "lblproductId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductId"
+            },
+            "lblproductName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductName"
+            },
+            "lblsortCode": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "SortCode"
+            },
+            "lblworkingBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "WorkingBalance"
+            }
+        },
+        {
+            "lblIBAN": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "IBAN"
+            },
+            "lblaccountId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountId"
+            },
+            "lblaccountStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountStatus"
+            },
+            "lblarrangementId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ArrangementId"
+            },
+            "lblavailableBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableBalance"
+            },
+            "lblavailableFunds": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableFunds"
+            },
+            "lblavailableLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableLimit"
+            },
+            "lblcategoryId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryId"
+            },
+            "lblcategoryName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryName"
+            },
+            "lblclearedBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ClearedBalance"
+            },
+            "lblcurrencyId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CurrencyId"
+            },
+            "lblcustomerId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerId"
+            },
+            "lblcustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerName"
+            },
+            "lbldisplayName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "DisplayName"
+            },
+            "lbllimitReference": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LimitReference"
+            },
+            "lbllockedAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LockedAmount"
+            },
+            "lblonlineActualBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineActualBalance"
+            },
+            "lblonlineLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineLimit"
+            },
+            "lblopeningDate": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OpeningDate"
+            },
+            "lblproductGroupId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductGroupId"
+            },
+            "lblproductId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductId"
+            },
+            "lblproductName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductName"
+            },
+            "lblsortCode": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "SortCode"
+            },
+            "lblworkingBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "WorkingBalance"
+            }
+        },
+        {
+            "lblIBAN": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "IBAN"
+            },
+            "lblaccountId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountId"
+            },
+            "lblaccountStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountStatus"
+            },
+            "lblarrangementId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ArrangementId"
+            },
+            "lblavailableBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableBalance"
+            },
+            "lblavailableFunds": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableFunds"
+            },
+            "lblavailableLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableLimit"
+            },
+            "lblcategoryId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryId"
+            },
+            "lblcategoryName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryName"
+            },
+            "lblclearedBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ClearedBalance"
+            },
+            "lblcurrencyId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CurrencyId"
+            },
+            "lblcustomerId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerId"
+            },
+            "lblcustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerName"
+            },
+            "lbldisplayName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "DisplayName"
+            },
+            "lbllimitReference": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LimitReference"
+            },
+            "lbllockedAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LockedAmount"
+            },
+            "lblonlineActualBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineActualBalance"
+            },
+            "lblonlineLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineLimit"
+            },
+            "lblopeningDate": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OpeningDate"
+            },
+            "lblproductGroupId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductGroupId"
+            },
+            "lblproductId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductId"
+            },
+            "lblproductName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductName"
+            },
+            "lblsortCode": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "SortCode"
+            },
+            "lblworkingBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "WorkingBalance"
+            }
+        },
+        {
+            "lblIBAN": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "IBAN"
+            },
+            "lblaccountId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountId"
+            },
+            "lblaccountStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AccountStatus"
+            },
+            "lblarrangementId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ArrangementId"
+            },
+            "lblavailableBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableBalance"
+            },
+            "lblavailableFunds": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableFunds"
+            },
+            "lblavailableLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "AvailableLimit"
+            },
+            "lblcategoryId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryId"
+            },
+            "lblcategoryName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CategoryName"
+            },
+            "lblclearedBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ClearedBalance"
+            },
+            "lblcurrencyId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CurrencyId"
+            },
+            "lblcustomerId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerId"
+            },
+            "lblcustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "CustomerName"
+            },
+            "lbldisplayName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "DisplayName"
+            },
+            "lbllimitReference": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LimitReference"
+            },
+            "lbllockedAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "LockedAmount"
+            },
+            "lblonlineActualBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineActualBalance"
+            },
+            "lblonlineLimit": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OnlineLimit"
+            },
+            "lblopeningDate": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "OpeningDate"
+            },
+            "lblproductGroupId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductGroupId"
+            },
+            "lblproductId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductId"
+            },
+            "lblproductName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "ProductName"
+            },
+            "lblsortCode": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "SortCode"
+            },
+            "lblworkingBalance": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "WorkingBalance"
+            }
+        }
+    ],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_indicator_": "none",
+    "_left_": {
+        "type": "string",
+        "value": "0%"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 2,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_top_": {
+        "type": "string",
+        "value": "0%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "actionsInfo": {
+        "dataPropertyName": "body",
+        "eventAssociationMeta": {
+            "actionTemplates": [
+                {
+                    "action_tag": "list_on_row_click",
+                    "event": "onRowClick",
+                    "template": {
+                        "addMappingConfig": {
+                            "id": "ADD_MAPPING_f13b89f0e5ff4be2a76b637adcea9510",
+                            "mappings": {},
+                            "mappingsOrder": [],
+                            "parentId": "IF_CONDITION_a4c7c9d9b76944478f9aab771cf02e04",
+                            "type": "ADD_MAPPING"
+                        },
+                        "checkCurrentBreakPoint": {
+                            "conditions": [
+                                {
+                                    "leftValue": "",
+                                    "leftValueType": "expression"
+                                }
+                            ],
+                            "id": "IF_CONDITION_c77989cd05304db687c9d0a1d917aa43",
+                            "parentId": "IF_CONDITION_a4c7c9d9b76944478f9aab771cf02e04",
+                            "type": "IF_CONDITION"
+                        },
+                        "checkIsListUiVisible": {
+                            "conditions": [
+                                {
+                                    "leftItemKUID": null,
+                                    "leftValue": "",
+                                    "leftValueType": "widgetprop",
+                                    "leftWidgetKUID": null,
+                                    "operator": "===",
+                                    "rightValue": "",
+                                    "rightValueType": "value"
+                                }
+                            ],
+                            "id": "IF_CONDITION_a36e7298a4fa482ab723ed21f2b74bb3",
+                            "parentId": "IF_CONDITION_c77989cd05304db687c9d0a1d917aa43",
+                            "type": "IF_CONDITION"
+                        },
+                        "codeSnippetAction": {
+                            "callbackType": null,
+                            "codeSnippet": "",
+                            "id": "ADD_SNIPPET_c500f5b2546a4343b1805d85d116f8f0",
+                            "parentId": "IF_CONDITION_a36e7298a4fa482ab723ed21f2b74bb3",
+                            "type": "ADD_SNIPPET"
+                        },
+                        "dismissLoadingIndicator": {
+                            "callbackType": "Callback",
+                            "id": "LOADING_INDICATOR_j2131d8c3ac94af193d6234e221a5e25",
+                            "parentId": "INVOKE_ASYNC_SERVICE_h0b18fd16ff34320a7cb711bef2714bf",
+                            "selectedOption": "dismiss",
+                            "type": "LOADING_INDICATOR"
+                        },
+                        "failureAlert": {
+                            "alertMessage": "Fetch failed! Please try again later.",
+                            "alertType": "constants.ALERT_TYPE_INFO",
+                            "id": "SHOW_ALERT_dd7041933a394133b6b07bd34d6ccc4e",
+                            "parentId": "ELSE_CONDITION_be3b017efc8a4b44bd862a4d853e2daa",
+                            "type": "SHOW_ALERT"
+                        },
+                        "failureCondition": {
+                            "callbackType": "Callback",
+                            "id": "ELSE_CONDITION_be3b017efc8a4b44bd862a4d853e2daa",
+                            "parentId": "INVOKE_ASYNC_SERVICE_h0b18fd16ff34320a7cb711bef2714bf",
+                            "type": "ELSE_CONDITION"
+                        },
+                        "mobileBreakpoints": [
+                            640
+                        ],
+                        "serviceCall": {
+                            "id": "INVOKE_ASYNC_SERVICE_h0b18fd16ff34320a7cb711bef2714bf",
+                            "mappings": {},
+                            "mappingsOrder": [],
+                            "serviceconfig": {
+                                "operationname": "",
+                                "serviceid": "",
+                                "servicename": "",
+                                "type": ""
+                            },
+                            "type": "INVOKE_ASYNC_SERVICE"
+                        },
+                        "setBackBtnProperty": {
+                            "id": "SET_WIDGET_PROPERTY_i803b5c6f8434f11a7d8ae39b674509b",
+                            "itemKUID": null,
+                            "itemType": "FORM",
+                            "parentId": "IF_CONDITION_a36e7298a4fa482ab723ed21f2b74bb3",
+                            "propertyName": null,
+                            "propertyValue": null,
+                            "type": "SET_WIDGET_PROPERTY",
+                            "widgetKUID": null
+                        },
+                        "setListUIproperty": {
+                            "id": "SET_WIDGET_PROPERTY_j52f9851ed534213996e509c6782517e",
+                            "itemKUID": null,
+                            "itemType": "FORM",
+                            "parentId": "IF_CONDITION_a36e7298a4fa482ab723ed21f2b74bb3",
+                            "propertyName": null,
+                            "propertyValue": null,
+                            "type": "SET_WIDGET_PROPERTY",
+                            "widgetKUID": null
+                        },
+                        "showLoadingIndicator": {
+                            "id": "LOADING_INDICATOR_dac5eac523fc488397f077bfec09c1ac",
+                            "selectedOption": "show",
+                            "type": "LOADING_INDICATOR"
+                        },
+                        "successCondition": {
+                            "callbackType": "Callback",
+                            "conditions": [
+                                {
+                                    "leftValue": "",
+                                    "leftValueType": "value",
+                                    "operator": "===",
+                                    "rightValue": "0",
+                                    "rightValueType": "value"
+                                }
+                            ],
+                            "id": "IF_CONDITION_a4c7c9d9b76944478f9aab771cf02e04",
+                            "parentId": "INVOKE_ASYNC_SERVICE_h0b18fd16ff34320a7cb711bef2714bf",
+                            "type": "IF_CONDITION"
+                        }
+                    }
+                }
+            ],
+            "skipMapping": true
+        },
+        "widgetPropertyName": "rowData"
+    },
+    "alternaterowskin": "sef31b44cd73447f930ac847920d03b1",
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "counter": "09",
+    "focusedindex": null,
+    "focuseditem": null,
+    "generatedtemplate": "ad07d5ac782142c2b9c580be36657cb1",
+    "groupcells": false,
+    "hasSections": false,
+    "id": "seggetAccountDetails",
+    "info": null,
+    "ipad": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iphone": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "g710ede078f14ee186204e54b404c211",
+    "masterdata": {},
+    "name": "kony.ui.SegmentedUI2",
+    "needpageindicator": false,
+    "pageoffdotimage": "pageoffdot.png",
+    "pageondotimage": "pageondot.png",
+    "parent": "flexListView",
+    "pf": "frmDashboardWeb",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainselection": false,
+    "rowTemplateId": "ad07d5ac782142c2b9c580be36657cb1",
+    "rowcounter": 9,
+    "rowfocusskin": "s33f5dca3a2b4d57b75b3192c86102e6",
+    "rowskin": "s60abb6fc3734532aa4c9617d10c2cf3",
+    "rowtemplate": "FBoxgetAccountDetails",
+    "screenlevelwidget": false,
+    "seccounter": 0,
+    "sectionheaderskin": "sb2dc4f38abf41e79b3e8699966a125e",
+    "selectedRows": null,
+    "selectedState": false,
+    "selectedindex": null,
+    "selectedindices": null,
+    "selecteditems": null,
+    "selectedsectionindex": 0,
+    "selectionbehavior": "default",
+    "separatorcolor": "aaaaaa00",
+    "separatorrequired": true,
+    "separatorthickness": 1,
+    "showscrollbars": false,
+    "viewtype": "tableview",
+    "vizProps": {},
+    "wType": "Segment",
+    "widgetalignment": 5,
+    "widgetdatamap": {
+        "lblIBAN": "lblIBAN",
+        "lblaccountId": "lblaccountId",
+        "lblaccountStatus": "lblaccountStatus",
+        "lblarrangementId": "lblarrangementId",
+        "lblavailableBalance": "lblavailableBalance",
+        "lblavailableFunds": "lblavailableFunds",
+        "lblavailableLimit": "lblavailableLimit",
+        "lblcategoryId": "lblcategoryId",
+        "lblcategoryName": "lblcategoryName",
+        "lblclearedBalance": "lblclearedBalance",
+        "lblcurrencyId": "lblcurrencyId",
+        "lblcustomerId": "lblcustomerId",
+        "lblcustomerName": "lblcustomerName",
+        "lbldisplayName": "lbldisplayName",
+        "lbllimitReference": "lbllimitReference",
+        "lbllockedAmount": "lbllockedAmount",
+        "lblonlineActualBalance": "lblonlineActualBalance",
+        "lblonlineLimit": "lblonlineLimit",
+        "lblopeningDate": "lblopeningDate",
+        "lblproductGroupId": "lblproductGroupId",
+        "lblproductId": "lblproductId",
+        "lblproductName": "lblproductName",
+        "lblsortCode": "lblsortCode",
+        "lblworkingBalance": "lblworkingBalance"
+    }
+}

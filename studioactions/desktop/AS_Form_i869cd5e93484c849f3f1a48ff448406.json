@@ -1,0 +1,82 @@
+{
+    "AS_Form_i869cd5e93484c849f3f1a48ff448406": {
+        "id": "AS_Form_i869cd5e93484c849f3f1a48ff448406",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "number",
+            "name": "breakpoint"
+        }],
+        "contextObj": {
+            "name": "frmDashboardWeb",
+            "type": "forms",
+            "platform": null,
+            "KUID": "f1148baafc3c424d9e10c87daf19208a"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "IF_CONDITION_d34ea4f2bf8c477f97ad914b40b2753a",
+            "type": "IF_CONDITION",
+            "conditions": [{
+                "leftValue": "[640].indexOf(breakpoint)",
+                "leftValueType": "value",
+                "operator": "===",
+                "rightValue": -1,
+                "rightValueType": "value"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "criteria": "all"
+        }, {
+            "id": "IF_CONDITION_ib013a1b59624533bacac6260354f942",
+            "type": "IF_CONDITION",
+            "conditions": [{
+                "leftValue": "isVisible",
+                "leftValueType": "widgetprop",
+                "operator": "===",
+                "rightValue": "false",
+                "rightValueType": "value",
+                "leftItemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                "leftWidgetKUID": "f1574c873cdb4e4badb81f3b3028e7c7"
+            }],
+            "parentId": "IF_CONDITION_d34ea4f2bf8c477f97ad914b40b2753a",
+            "callbackType": null,
+            "criteria": "all"
+        }, {
+            "id": "SET_FORM_WIDGET_PROPERTY_Untitled__onBreakpointChange_c1cdbdd414314bafa8f84fa2478edadf",
+            "type": "SET_WIDGET_PROPERTY",
+            "itemType": "FORM",
+            "itemId": null,
+            "widgetId": null,
+            "propertyName": "isVisible",
+            "propertyValue": "true",
+            "tabId": null,
+            "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+            "widgetKUID": "f1574c873cdb4e4badb81f3b3028e7c7",
+            "isSkinProperty": false,
+            "forkedPlatform": "all",
+            "parentId": "IF_CONDITION_ib013a1b59624533bacac6260354f942"
+        }, {
+            "id": "SET_FORM_WIDGET_PROPERTY_Untitled__onBreakpointChange_c2ea970822e14f0796a9f7c44d0dee8b",
+            "type": "SET_WIDGET_PROPERTY",
+            "itemType": "FORM",
+            "itemId": null,
+            "widgetId": null,
+            "propertyName": "isVisible",
+            "propertyValue": "false",
+            "tabId": null,
+            "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+            "widgetKUID": "fc60a7d642024950a5e9a240ff1de2ef",
+            "isSkinProperty": false,
+            "forkedPlatform": "all",
+            "parentId": "IF_CONDITION_ib013a1b59624533bacac6260354f942"
+        }, {
+            "id": "ADD_SNIPPET_onBreakpointChange_b1e46f41aaca4525a4a0168b8d1eb03b",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "self.view.forceLayout();",
+            "parentId": "IF_CONDITION_ib013a1b59624533bacac6260354f942"
+        }]
+    }
+}

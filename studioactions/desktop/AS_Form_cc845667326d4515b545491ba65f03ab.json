@@ -1,0 +1,1810 @@
+{
+    "AS_Form_cc845667326d4515b545491ba65f03ab": {
+        "id": "AS_Form_cc845667326d4515b545491ba65f03ab",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmDashboardWeb",
+            "type": "forms",
+            "platform": null,
+            "KUID": "f1148baafc3c424d9e10c87daf19208a"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "LOADING_INDICATOR_cc79f930b7484d3c81ea5e12b1bbecb3",
+            "selectedOption": "show",
+            "type": "LOADING_INDICATOR",
+            "skin": "none",
+            "position": "constants.LOADING_SCREEN_POSITION_FULL_SCREEN",
+            "isBlocked": "true",
+            "showProgressIndicator": "true"
+        }, {
+            "id": "INVOKE_ASYNC_SERVICE_g2fe5dbbdac6462e990839e2a6cc035c",
+            "type": "INVOKE_ASYNC_SERVICE",
+            "inputparams": null,
+            "httpheaders": null,
+            "httpconfigs": null,
+            "isasynchronous": true,
+            "mappings": {},
+            "mappingsOrder": [],
+            "serviceconfig": {
+                "servicename": "MEATransactIntegrationAPI",
+                "type": "integration",
+                "operationname": "getAccountDetails",
+                "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+            },
+            "enableMappingEditor": true
+        }, {
+            "id": "LOADING_INDICATOR_b6bf5553e07c40adb65e1de2eebfde45",
+            "selectedOption": "dismiss",
+            "parentId": "INVOKE_ASYNC_SERVICE_g2fe5dbbdac6462e990839e2a6cc035c",
+            "type": "LOADING_INDICATOR",
+            "callbackType": "Callback",
+            "skin": "none",
+            "position": "constants.LOADING_SCREEN_POSITION_FULL_SCREEN",
+            "isBlocked": "true",
+            "showProgressIndicator": "true"
+        }, {
+            "id": "IF_CONDITION_jf11668c5db9463b983a33abe7500f1b",
+            "type": "IF_CONDITION",
+            "conditions": [{
+                "leftValue": "getAccountDetails.opstatus",
+                "leftValueType": "value",
+                "operator": "===",
+                "rightValue": "0",
+                "rightValueType": "value"
+            }],
+            "parentId": "INVOKE_ASYNC_SERVICE_g2fe5dbbdac6462e990839e2a6cc035c",
+            "callbackType": "Callback",
+            "criteria": "all"
+        }, {
+            "id": "ADD_MAPPING_ffd97720d9dd4ce9b1ea96d3751d1533",
+            "type": "ADD_MAPPING",
+            "mappings": {
+                "ME_Mapping_i7809eb94f4249f19259b05d987818ac": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "body",
+                        "dataType": "collection",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "rowData",
+                        "widgetId": "seggetAccountDetails",
+                        "widgetPath": "this.view.seggetAccountDetails",
+                        "widgetType": "Segment",
+                        "dataType": "collection",
+                        "itemId": "frmDashboardWeb",
+                        "collectionId": "masterdata",
+                        "widgetKUID": "g710ede078f14ee186204e54b404c211",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_e13e5222d05f4eb8884392cc66e6d31f": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_e13e5222d05f4eb8884392cc66e6d31f",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "arrangementId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"arrangementId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblarrangementId",
+                        "widgetPath": "this.view.lblarrangementId",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "j3eb0b1dc0f644dfabc8fdcb3df94492",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_jc57c0126cc644c3a1a20232f59d206d": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_jc57c0126cc644c3a1a20232f59d206d",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "lockedAmount",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"lockedAmount\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lbllockedAmount",
+                        "widgetPath": "this.view.lbllockedAmount",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "b4b9dad8ee4e4ea09e349df0a30be5e5",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_c34618adc3344c7f857e5ab9a679369a": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_c34618adc3344c7f857e5ab9a679369a",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "limitReference",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"limitReference\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lbllimitReference",
+                        "widgetPath": "this.view.lbllimitReference",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "ea7d982d690f4b5c99041d9e8687955b",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_d911c55f58534d59bca9ced213f21f83": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_d911c55f58534d59bca9ced213f21f83",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "displayName",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"displayName\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lbldisplayName",
+                        "widgetPath": "this.view.lbldisplayName",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "e8ceca1a3e2c4f7381c627b33e35eeee",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_d63120d87c5c48cca825ab97927c8cc9": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_d63120d87c5c48cca825ab97927c8cc9",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "productGroupId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"productGroupId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblproductGroupId",
+                        "widgetPath": "this.view.lblproductGroupId",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "g7000500ba00490ea0a46e1a766c809d",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_d6cfccc4c7cb4a579e56355e0a4f4ea4": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_d6cfccc4c7cb4a579e56355e0a4f4ea4",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "categoryName",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"categoryName\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblcategoryName",
+                        "widgetPath": "this.view.lblcategoryName",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "g83dc3bbdd544b9a9581c9cf0173dcbb",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_j75b0ef0acc94548be7bd97815d7e5ff": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_j75b0ef0acc94548be7bd97815d7e5ff",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "productName",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"productName\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblproductName",
+                        "widgetPath": "this.view.lblproductName",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "g9afac64245945a29356dc77da40f7eb",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_f3ef3bf03f7f429498b5fd79a57a9d5f": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_f3ef3bf03f7f429498b5fd79a57a9d5f",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "availableBalance",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"availableBalance\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblavailableBalance",
+                        "widgetPath": "this.view.lblavailableBalance",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "g096d55cfe3f4f92abd6909a79f6eef5",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_ic932f01a6304dbf8bb18c040bb776b3": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_ic932f01a6304dbf8bb18c040bb776b3",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "accountStatus",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"accountStatus\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblaccountStatus",
+                        "widgetPath": "this.view.lblaccountStatus",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "a246029462464eeba1fac8b85a96f5fb",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_a73d73396dbc45449bc543f7c944d9bb": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_a73d73396dbc45449bc543f7c944d9bb",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "workingBalance",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"workingBalance\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblworkingBalance",
+                        "widgetPath": "this.view.lblworkingBalance",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "hc16e87fbb2342f0bc42a4a6dbb94789",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_ce400151bf69471095f8fef431793d43": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_ce400151bf69471095f8fef431793d43",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "customerId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"customerId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblcustomerId",
+                        "widgetPath": "this.view.lblcustomerId",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "f029f7cb0eab4aa6b0d8f3c6dbe85ac7",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_dd5e8684ace74261b4423ab1d86e2af6": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_dd5e8684ace74261b4423ab1d86e2af6",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "currencyId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"currencyId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblcurrencyId",
+                        "widgetPath": "this.view.lblcurrencyId",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "f175acf4353b42d9979127dcb436ff60",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_c36a6ea85b864a11bf73e0d369d38e71": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_c36a6ea85b864a11bf73e0d369d38e71",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "openingDate",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"openingDate\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblopeningDate",
+                        "widgetPath": "this.view.lblopeningDate",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "aad575406f494865ab0884c2537d093a",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_f2e54bd2fa1d4e8e988432482c973ee7": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_f2e54bd2fa1d4e8e988432482c973ee7",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "IBAN",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"IBAN\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblIBAN",
+                        "widgetPath": "this.view.lblIBAN",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "h1a9f2f3d9d845fbb95f9e504964d574",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_i094926d098544e18159879d029c44b9": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_i094926d098544e18159879d029c44b9",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "clearedBalance",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"clearedBalance\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblclearedBalance",
+                        "widgetPath": "this.view.lblclearedBalance",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "c4a9390e5f1e4a4098366b179796003c",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_c8af49020869436aaa3088a956841303": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_c8af49020869436aaa3088a956841303",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "productId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"productId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblproductId",
+                        "widgetPath": "this.view.lblproductId",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "cafb671cc9f445c0b28d723f15033540",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_ef8e972659104aeaa2f450b3347ed5f8": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_ef8e972659104aeaa2f450b3347ed5f8",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "sortCode",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"sortCode\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblsortCode",
+                        "widgetPath": "this.view.lblsortCode",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "c90f22f0def5456c9dc1fa6003d449f4",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_af22cd8091c44e2281aab7915feb4e44": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_af22cd8091c44e2281aab7915feb4e44",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "customerName",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"customerName\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblcustomerName",
+                        "widgetPath": "this.view.lblcustomerName",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "a9d90a5e90544f8882abb7b64aad86d0",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_c7aa0152b524453eb52664805bce696a": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_c7aa0152b524453eb52664805bce696a",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "accountId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"accountId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblaccountId",
+                        "widgetPath": "this.view.lblaccountId",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "ab1ef39149ab476fb29538c5052f40aa",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_a4f0fcaf750c4839b321e1484848e161": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_a4f0fcaf750c4839b321e1484848e161",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "availableLimit",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"availableLimit\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblavailableLimit",
+                        "widgetPath": "this.view.lblavailableLimit",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "i06037f041de4ca4b4467954eb16608c",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_jed5becd428b4bf5b877652d58b8fd47": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_jed5becd428b4bf5b877652d58b8fd47",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "availableFunds",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"availableFunds\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblavailableFunds",
+                        "widgetPath": "this.view.lblavailableFunds",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "fc24f17d157e45a0a8329a1e337c9298",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_c122b004dc574400ae8280d11972cb7c": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_c122b004dc574400ae8280d11972cb7c",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "onlineLimit",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"onlineLimit\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblonlineLimit",
+                        "widgetPath": "this.view.lblonlineLimit",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "i63dff5b9657427b9a02ff4bc0f745fc",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_bdaabb0c74f84a92aa8423a10bb55454": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_bdaabb0c74f84a92aa8423a10bb55454",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "onlineActualBalance",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"onlineActualBalance\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblonlineActualBalance",
+                        "widgetPath": "this.view.lblonlineActualBalance",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "e5cae19833b242bb8f1c350bd24a3253",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_bcc354f7706c4950a319208005e14c63": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_bcc354f7706c4950a319208005e14c63",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "categoryId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"categoryId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblcategoryId",
+                        "widgetPath": "this.view.lblcategoryId",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "templateType": "rowTemplate",
+                        "itemId": "frmDashboardWeb",
+                        "parentMappingId": "ME_Mapping_i7809eb94f4249f19259b05d987818ac",
+                        "segmentId": "seggetAccountDetails",
+                        "segmentKUID": "g710ede078f14ee186204e54b404c211",
+                        "widgetKUID": "a22908b456594bfb95a3eba766340361",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_b02f465e22644e77bd143a528bcc4d61": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_b02f465e22644e77bd143a528bcc4d61",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "arrangementId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"arrangementId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblarrangementIdValue",
+                        "widgetPath": "this.view.lblarrangementIdValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "af4a80f645504662b45e8a0fd9a3636e",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_b9bd31e9aaa64cb1bf12594fd04c572e": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_b9bd31e9aaa64cb1bf12594fd04c572e",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "lockedAmount",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"lockedAmount\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lbllockedAmountValue",
+                        "widgetPath": "this.view.lbllockedAmountValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "ef305ba1a1b246ad86faeb83a26d0949",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_if4a013e04f842bea5792a6dc3abf9a9": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_if4a013e04f842bea5792a6dc3abf9a9",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "limitReference",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"limitReference\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lbllimitReferenceValue",
+                        "widgetPath": "this.view.lbllimitReferenceValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "ec6c6021441e475f9f37dfb3e8b35d9d",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_c50466fadc844f41ad1cde0830c1c68b": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_c50466fadc844f41ad1cde0830c1c68b",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "displayName",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"displayName\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lbldisplayNameValue",
+                        "widgetPath": "this.view.lbldisplayNameValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "jf92e0eb3ef64c4e92c7c6efb3bfdbab",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_j1cfe27243794583b37a5c8fa7c6b966": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_j1cfe27243794583b37a5c8fa7c6b966",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "productGroupId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"productGroupId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblproductGroupIdValue",
+                        "widgetPath": "this.view.lblproductGroupIdValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "b2f958533f1a4d0eb355058062a787e1",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_a536c49015c64a868aa561471e6e4798": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_a536c49015c64a868aa561471e6e4798",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "categoryName",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"categoryName\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblcategoryNameValue",
+                        "widgetPath": "this.view.lblcategoryNameValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "a0319692d0204accb90e66c95ff62d1f",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_a928dd6a84a54a8d9ed7b071fd55d35b": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_a928dd6a84a54a8d9ed7b071fd55d35b",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "productName",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"productName\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblproductNameValue",
+                        "widgetPath": "this.view.lblproductNameValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "d152f04f6dc54a67af4a51b35f73a22f",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_b8196cc317c94c00b56bd8f2735a12b7": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_b8196cc317c94c00b56bd8f2735a12b7",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "availableBalance",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"availableBalance\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblavailableBalanceValue",
+                        "widgetPath": "this.view.lblavailableBalanceValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "a5672b9aa7ff4dfd8080aecf26704b3a",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_cc34a0728f474e5c897d5a3a3bf0bae6": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_cc34a0728f474e5c897d5a3a3bf0bae6",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "accountStatus",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"accountStatus\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblaccountStatusValue",
+                        "widgetPath": "this.view.lblaccountStatusValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "hf6e3dfe59d34859bd280cc0d6acdabb",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_j76ae6088ea94dacb01d072110f40823": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_j76ae6088ea94dacb01d072110f40823",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "workingBalance",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"workingBalance\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblworkingBalanceValue",
+                        "widgetPath": "this.view.lblworkingBalanceValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "f97c13577143407996cbee7ad48c3997",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_f73bc2fc1f4f4967803bfd8b1f5d7390": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_f73bc2fc1f4f4967803bfd8b1f5d7390",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "customerId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"customerId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblcustomerIdValue",
+                        "widgetPath": "this.view.lblcustomerIdValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "h955c4b037294c818a475e78e0ee278c",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_eea51367ed524a33a76876c7fc7fe644": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_eea51367ed524a33a76876c7fc7fe644",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "currencyId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"currencyId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblcurrencyIdValue",
+                        "widgetPath": "this.view.lblcurrencyIdValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "a315eb3a03014843a1d90d5b63672e4f",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_ga80e92048db4a42a2b66dee9c34edff": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_ga80e92048db4a42a2b66dee9c34edff",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "openingDate",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"openingDate\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblopeningDateValue",
+                        "widgetPath": "this.view.lblopeningDateValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "b77b51117f2a459f8897eed0c7fefcb5",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_ece3dfa68d074b8db8f0d9052c019b13": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_ece3dfa68d074b8db8f0d9052c019b13",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "IBAN",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"IBAN\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblIBANValue",
+                        "widgetPath": "this.view.lblIBANValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "i66dd6097bbb40578ced3b628c79b632",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_de533f70b8494257a7e5ac14c09769f0": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_de533f70b8494257a7e5ac14c09769f0",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "clearedBalance",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"clearedBalance\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblclearedBalanceValue",
+                        "widgetPath": "this.view.lblclearedBalanceValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "e825df69f67f4e65956884770a498b4d",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_i2fb895add67402b82ab428934e43abd": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_i2fb895add67402b82ab428934e43abd",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "productId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"productId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblproductIdValue",
+                        "widgetPath": "this.view.lblproductIdValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "a7933a169c834b448e5d37d6294fc9ee",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_b4638f3370134eb28e4fd6e7f6bdc074": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_b4638f3370134eb28e4fd6e7f6bdc074",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "sortCode",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"sortCode\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblsortCodeValue",
+                        "widgetPath": "this.view.lblsortCodeValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "bf2fb1c27d62477e84c694e7edc19b2d",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_adda61cf6c3042bebdf333cdce630a27": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_adda61cf6c3042bebdf333cdce630a27",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "customerName",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"customerName\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblcustomerNameValue",
+                        "widgetPath": "this.view.lblcustomerNameValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "h717acffe76d44d1b733fe7a320f07b6",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_h19b13cc74364f61b5fde33fdf08cb3d": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_h19b13cc74364f61b5fde33fdf08cb3d",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "accountId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"accountId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblaccountIdValue",
+                        "widgetPath": "this.view.lblaccountIdValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "e20f9fee585e4d4797dc96933d245768",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_d0ad854ca28141cc8f6d2968af5d1ed0": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_d0ad854ca28141cc8f6d2968af5d1ed0",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "availableLimit",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"availableLimit\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblavailableLimitValue",
+                        "widgetPath": "this.view.lblavailableLimitValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "f3ab3365240246ac911562f7d9e3a3a5",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_g37b04d70e404eb0a402c537808d6d78": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_g37b04d70e404eb0a402c537808d6d78",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "availableFunds",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"availableFunds\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblavailableFundsValue",
+                        "widgetPath": "this.view.lblavailableFundsValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "eca0a9f418e447eaad0b5206dde9394c",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_ad92a3921bd24555b6a97117cb3e8e8c": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_ad92a3921bd24555b6a97117cb3e8e8c",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "onlineLimit",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"onlineLimit\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblonlineLimitValue",
+                        "widgetPath": "this.view.lblonlineLimitValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "b9b064274e984acc8a743941c1cf08af",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_hc22491b222743ed997aadc8bd8ba488": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_hc22491b222743ed997aadc8bd8ba488",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "onlineActualBalance",
+                        "dataType": "number",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"onlineActualBalance\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblonlineActualBalanceValue",
+                        "widgetPath": "this.view.lblonlineActualBalanceValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "e1099dbdee1e4951b27a737ab751b7c1",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                },
+                "ME_Mapping_ffdc17ff11564ca48d4ca9c1cf8cce7c": {
+                    "channel": "desktop",
+                    "id": "ME_Mapping_ffdc17ff11564ca48d4ca9c1cf8cce7c",
+                    "type": "MAPPING",
+                    "callbackType": null,
+                    "rectified": true,
+                    "source": {
+                        "type": "Services",
+                        "propertyName": "categoryId",
+                        "dataType": "string",
+                        "collectionId": "body",
+                        "propertyPath": "[\"body\"][0][\"categoryId\"]",
+                        "forkedPlatform": "all",
+                        "serviceconfig": {
+                            "servicename": "MEATransactIntegrationAPI",
+                            "type": "integration",
+                            "operationname": "getAccountDetails",
+                            "serviceid": "55e4a5ed-3a4c-4d34-a6a7-1c0fa1910cbb"
+                        }
+                    },
+                    "target": {
+                        "type": "Forms",
+                        "propertyName": "text",
+                        "widgetId": "lblcategoryIdValue",
+                        "widgetPath": "this.view.lblcategoryIdValue",
+                        "widgetType": "Label",
+                        "dataType": "string",
+                        "itemId": "frmDashboardWeb",
+                        "widgetKUID": "ed92893e0bd94fd89ec057c5c1e3ad83",
+                        "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+                        "forkedPlatform": "all"
+                    }
+                }
+            },
+            "mappingsOrder": ["ME_Mapping_i7809eb94f4249f19259b05d987818ac", "ME_Mapping_e13e5222d05f4eb8884392cc66e6d31f", "ME_Mapping_jc57c0126cc644c3a1a20232f59d206d", "ME_Mapping_c34618adc3344c7f857e5ab9a679369a", "ME_Mapping_d911c55f58534d59bca9ced213f21f83", "ME_Mapping_d63120d87c5c48cca825ab97927c8cc9", "ME_Mapping_d6cfccc4c7cb4a579e56355e0a4f4ea4", "ME_Mapping_j75b0ef0acc94548be7bd97815d7e5ff", "ME_Mapping_f3ef3bf03f7f429498b5fd79a57a9d5f", "ME_Mapping_ic932f01a6304dbf8bb18c040bb776b3", "ME_Mapping_a73d73396dbc45449bc543f7c944d9bb", "ME_Mapping_ce400151bf69471095f8fef431793d43", "ME_Mapping_dd5e8684ace74261b4423ab1d86e2af6", "ME_Mapping_c36a6ea85b864a11bf73e0d369d38e71", "ME_Mapping_f2e54bd2fa1d4e8e988432482c973ee7", "ME_Mapping_i094926d098544e18159879d029c44b9", "ME_Mapping_c8af49020869436aaa3088a956841303", "ME_Mapping_ef8e972659104aeaa2f450b3347ed5f8", "ME_Mapping_af22cd8091c44e2281aab7915feb4e44", "ME_Mapping_c7aa0152b524453eb52664805bce696a", "ME_Mapping_a4f0fcaf750c4839b321e1484848e161", "ME_Mapping_jed5becd428b4bf5b877652d58b8fd47", "ME_Mapping_c122b004dc574400ae8280d11972cb7c", "ME_Mapping_bdaabb0c74f84a92aa8423a10bb55454", "ME_Mapping_bcc354f7706c4950a319208005e14c63", "ME_Mapping_b02f465e22644e77bd143a528bcc4d61", "ME_Mapping_b9bd31e9aaa64cb1bf12594fd04c572e", "ME_Mapping_if4a013e04f842bea5792a6dc3abf9a9", "ME_Mapping_c50466fadc844f41ad1cde0830c1c68b", "ME_Mapping_j1cfe27243794583b37a5c8fa7c6b966", "ME_Mapping_a536c49015c64a868aa561471e6e4798", "ME_Mapping_a928dd6a84a54a8d9ed7b071fd55d35b", "ME_Mapping_b8196cc317c94c00b56bd8f2735a12b7", "ME_Mapping_cc34a0728f474e5c897d5a3a3bf0bae6", "ME_Mapping_j76ae6088ea94dacb01d072110f40823", "ME_Mapping_f73bc2fc1f4f4967803bfd8b1f5d7390", "ME_Mapping_eea51367ed524a33a76876c7fc7fe644", "ME_Mapping_ga80e92048db4a42a2b66dee9c34edff", "ME_Mapping_ece3dfa68d074b8db8f0d9052c019b13", "ME_Mapping_de533f70b8494257a7e5ac14c09769f0", "ME_Mapping_i2fb895add67402b82ab428934e43abd", "ME_Mapping_b4638f3370134eb28e4fd6e7f6bdc074", "ME_Mapping_adda61cf6c3042bebdf333cdce630a27", "ME_Mapping_h19b13cc74364f61b5fde33fdf08cb3d", "ME_Mapping_d0ad854ca28141cc8f6d2968af5d1ed0", "ME_Mapping_g37b04d70e404eb0a402c537808d6d78", "ME_Mapping_ad92a3921bd24555b6a97117cb3e8e8c", "ME_Mapping_hc22491b222743ed997aadc8bd8ba488", "ME_Mapping_ffdc17ff11564ca48d4ca9c1cf8cce7c"],
+            "parentId": "IF_CONDITION_jf11668c5db9463b983a33abe7500f1b",
+            "enableMappingEditor": true
+        }, {
+            "id": "ELSE_CONDITION_j4e52aca962b4aac9d2bf62a8f3c2961",
+            "type": "ELSE_CONDITION",
+            "conditions": [],
+            "parentId": "INVOKE_ASYNC_SERVICE_g2fe5dbbdac6462e990839e2a6cc035c",
+            "callbackType": "Callback",
+            "criteria": "all"
+        }, {
+            "id": "SHOW_ALERT_g6c2539d791c44e4b82cddc5d0ca5334",
+            "type": "SHOW_ALERT",
+            "alertType": "constants.ALERT_TYPE_INFO",
+            "alertTitle": null,
+            "yesLabel": null,
+            "noLabel": null,
+            "alertIcon": null,
+            "alertMessage": "Fetch failed! Please try again later.",
+            "messageType": "constant",
+            "alertHandler": null,
+            "parentId": "ELSE_CONDITION_j4e52aca962b4aac9d2bf62a8f3c2961",
+            "alertTitlei18n": null,
+            "yesLabeli18n": null,
+            "noLabeli18n": null,
+            "alertMessagei18n": null,
+            "iconPosition": "constants.ALERT_ICON_POSITION_LEFT",
+            "disabled": null
+        }]
+    }
+}

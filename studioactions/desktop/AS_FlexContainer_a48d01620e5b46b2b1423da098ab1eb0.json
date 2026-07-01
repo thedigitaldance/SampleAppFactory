@@ -1,0 +1,47 @@
+{
+    "AS_FlexContainer_a48d01620e5b46b2b1423da098ab1eb0": {
+        "id": "AS_FlexContainer_a48d01620e5b46b2b1423da098ab1eb0",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmDashboardWeb",
+            "type": "forms",
+            "platform": null,
+            "KUID": "f1148baafc3c424d9e10c87daf19208a"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "IF_CONDITION_aeb5a57062984e36b1c39efdc5c1b0a2",
+            "type": "IF_CONDITION",
+            "conditions": [{
+                "leftValue": "[640].indexOf(kony.application.getCurrentBreakpoint()) !== -1",
+                "leftValueType": "expression"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "criteria": "all"
+        }, {
+            "id": "SET_FORM_WIDGET_PROPERTY_Untitled__onClick_e03f7f24ee1e4fcba531ecd61d907b23",
+            "type": "SET_WIDGET_PROPERTY",
+            "itemType": "FORM",
+            "itemId": "frmDashboardWeb",
+            "widgetId": "flexListView",
+            "propertyName": "isVisible",
+            "propertyValue": "true",
+            "itemKUID": "f1148baafc3c424d9e10c87daf19208a",
+            "widgetKUID": "f1574c873cdb4e4badb81f3b3028e7c7",
+            "isSkinProperty": false,
+            "forkedPlatform": "all",
+            "parentId": "IF_CONDITION_aeb5a57062984e36b1c39efdc5c1b0a2",
+            "widgetPath": "this.view.flexListView"
+        }, {
+            "id": "ADD_SNIPPET_onClick_a62bb1f0867348638c0c66a7dc784767",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "self.view.forceLayout();",
+            "parentId": "IF_CONDITION_aeb5a57062984e36b1c39efdc5c1b0a2"
+        }]
+    }
+}

@@ -1,0 +1,855 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "76.67%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "21.96%"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "sa758873bc494fc8a148ecc846309314",
+    "_top_": {
+        "type": "string",
+        "value": "22.20%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "61.49%"
+    },
+    "actionsInfo": {
+        "skipMapping": true
+    },
+    "allboxes": [],
+    "canUpdateUI": true,
+    "children": [
+        "flexListView",
+        "flexDetails"
+    ],
+    "clipbounds": true,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flexListAndDetails",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "ce55c2cc0ab34d50a040bb92c0354c3f",
+    "layouttype": 3,
+    "name": "kony.ui.FlexContainer",
+    "parent": "frmDashboardWeb",
+    "pf": "frmDashboardWeb",
+    "responsiveData": {
+        "b1": {},
+        "b2": {},
+        "b3": {}
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "vizProps": {
+        "dynamicPropertiesConfig": {
+            "dataCollectionId": "body",
+            "flexKUID": "jba69823344d4813a630a696be7dd324",
+            "operationName": "getAccountDetails",
+            "parentParameters": [],
+            "rowTemplateKUID": "ad07d5ac782142c2b9c580be36657cb1",
+            "segmentKUID": "g710ede078f14ee186204e54b404c211",
+            "serviceName": "MEATransactIntegrationAPI",
+            "serviceType": "integration",
+            "viewType": "List and Detail form ui",
+            "widgetsConfig": {
+                "detailsViewConfig": {
+                    "IBAN": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "h58a4696337f4b4f96cd259452f6fcaa",
+                            "name": {
+                                "kuid": "f9329c1ec8b24be382d7019d3ddafb68",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "i66dd6097bbb40578ced3b628c79b632",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "IBAN"
+                            },
+                            "generate": true,
+                            "index": 13
+                        }
+                    },
+                    "accountId": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "b87b936028b344d183d7099e1e572653",
+                            "name": {
+                                "kuid": "h4d78fd38da74e6ebd1a6089ecddb2cd",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "e20f9fee585e4d4797dc96933d245768",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "accountId"
+                            },
+                            "generate": true,
+                            "index": 18
+                        }
+                    },
+                    "accountStatus": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "i64e711585604aa584e45654dc66e085",
+                            "name": {
+                                "kuid": "g611e3db9dba45e69ed9b2d188a66be5",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "hf6e3dfe59d34859bd280cc0d6acdabb",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "accountStatus"
+                            },
+                            "generate": true,
+                            "index": 8
+                        }
+                    },
+                    "arrangementId": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "b4286551d8dd4e0c815d7aa2024897a9",
+                            "name": {
+                                "kuid": "de5a41eeae4849a2a2231514717a81cb",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "af4a80f645504662b45e8a0fd9a3636e",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "arrangementId"
+                            },
+                            "generate": true,
+                            "index": 0
+                        }
+                    },
+                    "availableBalance": {
+                        "dataType": "number",
+                        "layoutConfig": {
+                            "kuid": "cf44a521cdba49b8a82e5c145f117a14",
+                            "name": {
+                                "kuid": "e32a9b1603614fbb8c749421a2babf87",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "a5672b9aa7ff4dfd8080aecf26704b3a",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "availableBalance"
+                            },
+                            "generate": true,
+                            "index": 7
+                        }
+                    },
+                    "availableFunds": {
+                        "dataType": "number",
+                        "layoutConfig": {
+                            "kuid": "bd86f3f9b4eb40fd860bfb32c350b18b",
+                            "name": {
+                                "kuid": "g971ede18059422a82bf4b7d204410cb",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "eca0a9f418e447eaad0b5206dde9394c",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "availableFunds"
+                            },
+                            "generate": true,
+                            "index": 20
+                        }
+                    },
+                    "availableLimit": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "ff5537aee56644cfa6dc9cc7569d7d60",
+                            "name": {
+                                "kuid": "b020924b19d0456c8e474f92b9c0cd9b",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "f3ab3365240246ac911562f7d9e3a3a5",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "availableLimit"
+                            },
+                            "generate": true,
+                            "index": 19
+                        }
+                    },
+                    "categoryId": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "ce86d3aaab6e43e1b862ebeff90b4e7f",
+                            "name": {
+                                "kuid": "a2003a5a9292442d9d9e38446ea5acf9",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "ed92893e0bd94fd89ec057c5c1e3ad83",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "categoryId"
+                            },
+                            "generate": true,
+                            "index": 23
+                        }
+                    },
+                    "categoryName": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "d69fb4fe9bd44df18278780f7c7faa7a",
+                            "name": {
+                                "kuid": "j00a3cb6ad01401b9b8286bbe1ddc5c9",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "a0319692d0204accb90e66c95ff62d1f",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "categoryName"
+                            },
+                            "generate": true,
+                            "index": 5
+                        }
+                    },
+                    "clearedBalance": {
+                        "dataType": "number",
+                        "layoutConfig": {
+                            "kuid": "aa66d9f79ec64a05b048ab4e7df4fd35",
+                            "name": {
+                                "kuid": "c91ce31b86794407a326129fd36cce60",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "e825df69f67f4e65956884770a498b4d",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "clearedBalance"
+                            },
+                            "generate": true,
+                            "index": 14
+                        }
+                    },
+                    "currencyId": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "a867e052fe7844b7af8067d6b9cd51ab",
+                            "name": {
+                                "kuid": "i8a5026dd51e431fa3ad4f598e22e43f",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "a315eb3a03014843a1d90d5b63672e4f",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "currencyId"
+                            },
+                            "generate": true,
+                            "index": 11
+                        }
+                    },
+                    "customerId": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "dfa297e0c60a497f860e51f2300a5ace",
+                            "name": {
+                                "kuid": "af783be46fca45cd86a949b28d082b74",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "h955c4b037294c818a475e78e0ee278c",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "customerId"
+                            },
+                            "generate": true,
+                            "index": 10
+                        }
+                    },
+                    "customerName": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "bd3108c90b8245b0bcf3a35fac024731",
+                            "name": {
+                                "kuid": "e26b50b6e53f46a88ede5cce385c7940",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "h717acffe76d44d1b733fe7a320f07b6",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "customerName"
+                            },
+                            "generate": true,
+                            "index": 17
+                        }
+                    },
+                    "displayName": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "i0db407e776444c2821d179e4b9cdc00",
+                            "name": {
+                                "kuid": "id90dbe3d01b48b99649a30af834acba",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "jf92e0eb3ef64c4e92c7c6efb3bfdbab",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "displayName"
+                            },
+                            "generate": true,
+                            "index": 3
+                        }
+                    },
+                    "limitReference": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "b3c1ebaa0f034037b32aba3b9c980e83",
+                            "name": {
+                                "kuid": "f5af76315ab243d080ea07434b95c97f",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "ec6c6021441e475f9f37dfb3e8b35d9d",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "limitReference"
+                            },
+                            "generate": true,
+                            "index": 2
+                        }
+                    },
+                    "lockedAmount": {
+                        "dataType": "number",
+                        "layoutConfig": {
+                            "kuid": "i80979a4afbf498b831b2101ebe597b3",
+                            "name": {
+                                "kuid": "ef74196a1121416fa92f40385fe13f94",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "ef305ba1a1b246ad86faeb83a26d0949",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "lockedAmount"
+                            },
+                            "generate": true,
+                            "index": 1
+                        }
+                    },
+                    "onlineActualBalance": {
+                        "dataType": "number",
+                        "layoutConfig": {
+                            "kuid": "be5125451cf545f79affbcd5c3316867",
+                            "name": {
+                                "kuid": "ea3c310197f04e63b811e5fab8583e60",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "e1099dbdee1e4951b27a737ab751b7c1",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "onlineActualBalance"
+                            },
+                            "generate": true,
+                            "index": 22
+                        }
+                    },
+                    "onlineLimit": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "e260ef6aff234628a3c31f962ef463d3",
+                            "name": {
+                                "kuid": "f6f9a7243b9b4b95962729fc13e54235",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "b9b064274e984acc8a743941c1cf08af",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "onlineLimit"
+                            },
+                            "generate": true,
+                            "index": 21
+                        }
+                    },
+                    "openingDate": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "he4a819ae2a547f4a08a869dea95562f",
+                            "name": {
+                                "kuid": "bb778c24aa2147c38829de9f803697de",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "b77b51117f2a459f8897eed0c7fefcb5",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "openingDate"
+                            },
+                            "generate": true,
+                            "index": 12
+                        }
+                    },
+                    "productGroupId": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "dd6a674c71814e11b42bce47b5628b68",
+                            "name": {
+                                "kuid": "b439bbd9d632493aa1d6cb2d5fba2f9a",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "b2f958533f1a4d0eb355058062a787e1",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "productGroupId"
+                            },
+                            "generate": true,
+                            "index": 4
+                        }
+                    },
+                    "productId": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "b40d42fb19fc4941830406f7174b4bdb",
+                            "name": {
+                                "kuid": "g6daa5cd11bc42279320baf00422c3af",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "a7933a169c834b448e5d37d6294fc9ee",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "productId"
+                            },
+                            "generate": true,
+                            "index": 15
+                        }
+                    },
+                    "productName": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "c9d7ed92a4f44018a7d4980ffbd0d3d0",
+                            "name": {
+                                "kuid": "cbb8ffe2a6cf4470b116cba5597a3659",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "d152f04f6dc54a67af4a51b35f73a22f",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "productName"
+                            },
+                            "generate": true,
+                            "index": 6
+                        }
+                    },
+                    "sortCode": {
+                        "dataType": "string",
+                        "layoutConfig": {
+                            "kuid": "b327d55a658b41d19c06f9469ea2ae53",
+                            "name": {
+                                "kuid": "f99e48aff3c34efc9931aaa7332c8b30",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "bf2fb1c27d62477e84c694e7edc19b2d",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "sortCode"
+                            },
+                            "generate": true,
+                            "index": 16
+                        }
+                    },
+                    "workingBalance": {
+                        "dataType": "number",
+                        "layoutConfig": {
+                            "kuid": "cb815f2516f74cfe9234d9f1f04a75b8",
+                            "name": {
+                                "kuid": "cd84ffc20c7148bd9fa7998d323cbd26",
+                                "wType": "Label"
+                            },
+                            "value": {
+                                "kuid": "f97c13577143407996cbee7ad48c3997",
+                                "wType": "Label"
+                            },
+                            "wType": "FlexContainer"
+                        },
+                        "properties": {
+                            "displayName": {
+                                "key": "text",
+                                "value": "workingBalance"
+                            },
+                            "generate": true,
+                            "index": 9
+                        }
+                    }
+                },
+                "listViewConfig": {
+                    "IBAN": {
+                        "dataType": "string",
+                        "kuid": "h1a9f2f3d9d845fbb95f9e504964d574",
+                        "properties": {
+                            "generate": true,
+                            "index": 13
+                        },
+                        "wType": "Label"
+                    },
+                    "accountId": {
+                        "dataType": "string",
+                        "kuid": "ab1ef39149ab476fb29538c5052f40aa",
+                        "properties": {
+                            "generate": true,
+                            "index": 18
+                        },
+                        "wType": "Label"
+                    },
+                    "accountStatus": {
+                        "dataType": "string",
+                        "kuid": "a246029462464eeba1fac8b85a96f5fb",
+                        "properties": {
+                            "generate": true,
+                            "index": 8
+                        },
+                        "wType": "Label"
+                    },
+                    "arrangementId": {
+                        "dataType": "string",
+                        "kuid": "j3eb0b1dc0f644dfabc8fdcb3df94492",
+                        "properties": {
+                            "generate": true,
+                            "index": 0
+                        },
+                        "wType": "Label"
+                    },
+                    "availableBalance": {
+                        "dataType": "number",
+                        "kuid": "g096d55cfe3f4f92abd6909a79f6eef5",
+                        "properties": {
+                            "generate": true,
+                            "index": 7
+                        },
+                        "wType": "Label"
+                    },
+                    "availableFunds": {
+                        "dataType": "number",
+                        "kuid": "fc24f17d157e45a0a8329a1e337c9298",
+                        "properties": {
+                            "generate": true,
+                            "index": 20
+                        },
+                        "wType": "Label"
+                    },
+                    "availableLimit": {
+                        "dataType": "string",
+                        "kuid": "i06037f041de4ca4b4467954eb16608c",
+                        "properties": {
+                            "generate": true,
+                            "index": 19
+                        },
+                        "wType": "Label"
+                    },
+                    "categoryId": {
+                        "dataType": "string",
+                        "kuid": "a22908b456594bfb95a3eba766340361",
+                        "properties": {
+                            "generate": true,
+                            "index": 23
+                        },
+                        "wType": "Label"
+                    },
+                    "categoryName": {
+                        "dataType": "string",
+                        "kuid": "g83dc3bbdd544b9a9581c9cf0173dcbb",
+                        "properties": {
+                            "generate": true,
+                            "index": 5
+                        },
+                        "wType": "Label"
+                    },
+                    "clearedBalance": {
+                        "dataType": "number",
+                        "kuid": "c4a9390e5f1e4a4098366b179796003c",
+                        "properties": {
+                            "generate": true,
+                            "index": 14
+                        },
+                        "wType": "Label"
+                    },
+                    "currencyId": {
+                        "dataType": "string",
+                        "kuid": "f175acf4353b42d9979127dcb436ff60",
+                        "properties": {
+                            "generate": true,
+                            "index": 11
+                        },
+                        "wType": "Label"
+                    },
+                    "customerId": {
+                        "dataType": "string",
+                        "kuid": "f029f7cb0eab4aa6b0d8f3c6dbe85ac7",
+                        "properties": {
+                            "generate": true,
+                            "index": 10
+                        },
+                        "wType": "Label"
+                    },
+                    "customerName": {
+                        "dataType": "string",
+                        "kuid": "a9d90a5e90544f8882abb7b64aad86d0",
+                        "properties": {
+                            "generate": true,
+                            "index": 17
+                        },
+                        "wType": "Label"
+                    },
+                    "displayName": {
+                        "dataType": "string",
+                        "kuid": "e8ceca1a3e2c4f7381c627b33e35eeee",
+                        "properties": {
+                            "generate": true,
+                            "index": 3
+                        },
+                        "wType": "Label"
+                    },
+                    "limitReference": {
+                        "dataType": "string",
+                        "kuid": "ea7d982d690f4b5c99041d9e8687955b",
+                        "properties": {
+                            "generate": true,
+                            "index": 2
+                        },
+                        "wType": "Label"
+                    },
+                    "lockedAmount": {
+                        "dataType": "number",
+                        "kuid": "b4b9dad8ee4e4ea09e349df0a30be5e5",
+                        "properties": {
+                            "generate": true,
+                            "index": 1
+                        },
+                        "wType": "Label"
+                    },
+                    "onlineActualBalance": {
+                        "dataType": "number",
+                        "kuid": "e5cae19833b242bb8f1c350bd24a3253",
+                        "properties": {
+                            "generate": true,
+                            "index": 22
+                        },
+                        "wType": "Label"
+                    },
+                    "onlineLimit": {
+                        "dataType": "string",
+                        "kuid": "i63dff5b9657427b9a02ff4bc0f745fc",
+                        "properties": {
+                            "generate": true,
+                            "index": 21
+                        },
+                        "wType": "Label"
+                    },
+                    "openingDate": {
+                        "dataType": "string",
+                        "kuid": "aad575406f494865ab0884c2537d093a",
+                        "properties": {
+                            "generate": true,
+                            "index": 12
+                        },
+                        "wType": "Label"
+                    },
+                    "productGroupId": {
+                        "dataType": "string",
+                        "kuid": "g7000500ba00490ea0a46e1a766c809d",
+                        "properties": {
+                            "generate": true,
+                            "index": 4
+                        },
+                        "wType": "Label"
+                    },
+                    "productId": {
+                        "dataType": "string",
+                        "kuid": "cafb671cc9f445c0b28d723f15033540",
+                        "properties": {
+                            "generate": true,
+                            "index": 15
+                        },
+                        "wType": "Label"
+                    },
+                    "productName": {
+                        "dataType": "string",
+                        "kuid": "g9afac64245945a29356dc77da40f7eb",
+                        "properties": {
+                            "generate": true,
+                            "index": 6
+                        },
+                        "wType": "Label"
+                    },
+                    "sortCode": {
+                        "dataType": "string",
+                        "kuid": "c90f22f0def5456c9dc1fa6003d449f4",
+                        "properties": {
+                            "generate": true,
+                            "index": 16
+                        },
+                        "wType": "Label"
+                    },
+                    "workingBalance": {
+                        "dataType": "number",
+                        "kuid": "hc16e87fbb2342f0bc42a4a6dbb94789",
+                        "properties": {
+                            "generate": true,
+                            "index": 9
+                        },
+                        "wType": "Label"
+                    }
+                }
+            }
+        }
+    },
+    "wType": "FlexContainer",
+    "widgetalignment": 1,
+    "zindex": 1
+}

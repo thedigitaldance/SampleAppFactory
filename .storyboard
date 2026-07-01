@@ -1,0 +1,51 @@
+{
+    "models": {
+        "mobile": {
+            "class": "GraphLinksModel",
+            "linkDataArray": [
+                {
+                    "actionId": "NAVIGATE_TO_FORM__ecfe284988c140928b417503bc8e9ab8",
+                    "actionSequenceId": "AS_Button_aea141c64f4d4d8da8d7b97fa861559a",
+                    "beautifiedPath": "frmLogin > btnGo > onClick",
+                    "evt": "ide_onClick",
+                    "from": "f409d0f0a43e43148a1023bfdc11aa7d",
+                    "isPSP": false,
+                    "points": [
+                        88.6,
+                        624.7544921875,
+                        88.6,
+                        614.7544921875,
+                        88.6,
+                        614.7544921875,
+                        88.6,
+                        614.7544921875,
+                        88.6,
+                        344.3544921875,
+                        88.6,
+                        334.3544921875
+                    ],
+                    "to": "a1ae77a1c2f14ef4a76a70a8dffed59e",
+                    "widgetKUID": "j5ac90e5ddc040febcbbca42a5b8d79f"
+                }
+            ],
+            "nodeDataArray": [
+                {
+                    "formKUID": "a1ae77a1c2f14ef4a76a70a8dffed59e",
+                    "formName": "frmDashboard",
+                    "isStartupForm": false,
+                    "key": "a1ae77a1c2f14ef4a76a70a8dffed59e",
+                    "loc": "8 24.7544921875",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "f409d0f0a43e43148a1023bfdc11aa7d",
+                    "formName": "frmLogin",
+                    "isStartupForm": true,
+                    "key": "f409d0f0a43e43148a1023bfdc11aa7d",
+                    "loc": "8 624.7544921875",
+                    "thumbnailURL": null
+                }
+            ]
+        }
+    }
+}
